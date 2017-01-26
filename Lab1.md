@@ -24,6 +24,7 @@ In this Chat application a user can create an chat account. He can login using h
 https://github.com/AshwiniGutha/AseTutorial/wiki/Lab1
 
 4.Remote repository in GitHub is created and it is cloned to the local directory. Then two folders source and documentation are added in the local repository and these changes are committed using GitBash and then Master branch is pushed to remote repository using command git push origin master
+
 Now these two folders can be seen in remote repository as well.
 
 https://github.com/AshwiniGutha/AseTutorial/tree/master/Lab1
