@@ -4,7 +4,7 @@ Name: Ashwini Gutha
 
 In this Lab we created a Web application with three pages. Login page includes 2 buttons login, register. On clicking register button, page is transferred to registration page. On clicking login, it navigates to home page. Registration page has a form to take basic information from the user.Home page uses Google Maps API to mark Start and End Points. It uses Wunderground API to display the weather details for both the places. The locations also have auto complete feature for input.
 
-1.Wireframes for a Web application with 3 pages.
+****1.Wireframes for a Web application with 3 pages.****
 
 **Wireframe for Login page:**
 
@@ -18,7 +18,7 @@ In this Lab we created a Web application with three pages. Login page includes 2
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab2/Documentation/homepageWireframe.PNG)
 
-WebApplication with Login, Registration and Home page.
+****WebApplication with Login, Registration and Home page.****
 
 2.**Login Page:** On clicking login button the page is directed to Home page. On clicking Register the page redirects to registration page.
 
