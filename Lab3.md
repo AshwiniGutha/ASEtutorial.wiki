@@ -47,3 +47,7 @@ Wireframe for Home page:
 **Output of Google knowledge graph search service**
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab3/Documentation/output3.png)
+
+5.Quality of the code is tested using JavaScript Code Quality Tool JSLint.
+
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab3/Documentation/jslint.png)
