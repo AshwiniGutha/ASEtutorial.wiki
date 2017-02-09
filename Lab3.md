@@ -30,7 +30,7 @@ Wireframe for Home page:
 
 **Google custom search web service**
 
-![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab3/Documentation/webservice.png)
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab3/Documentation/googlewebsearch.png)
 
 **Output of Google custom search web service search results**
 
