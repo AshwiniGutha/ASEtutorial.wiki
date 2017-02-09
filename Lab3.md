@@ -2,7 +2,7 @@
 
 Name: Ashwini Gutha
 
-In this Lab we created a Web application with Gmail OAuth Login & Registration page. A Client Side Mash Up is also created  using google custom search web service and google knowledge search graph knowledge service. 
+In this Lab we created a Web application with Gmail OAuth Login & Registration page. A Client Side Mash Up is also created  using google custom search web service and google knowledge search graph knowledge service. Google custom search web service gives images and web results of the search results.
 
 **1.Wireframes for the Web application** 
 
@@ -24,7 +24,7 @@ Wireframe for Home page:
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab3/Documentation/LoginWithGoogle.png)
 
-**4.Home Page:** Home page is a MashUp application. It uses two web services. Home page uses google custom search web service to search anything and it also uses google knowledge graph search service.
+**4.Home Page:** Home page is a MashUp application. It uses two web services. Home page uses google custom search web service to search anything and it also uses google knowledge graph search service. on clicking logout the home page will redirect to login page.
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab3/Documentation/homePage.png)
 
