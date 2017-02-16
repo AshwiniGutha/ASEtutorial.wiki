@@ -35,7 +35,7 @@ On clicking register button, page is transferred to registration page. On clicki
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab4/Documentation/main3.jpg)
 
-**My application is also deployed on Smart watch emulator. **
+My application is also deployed on Smart watch emulator. 
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab4/Documentation/Capture.PNG)
 
