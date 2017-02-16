@@ -3,7 +3,8 @@
 
 **Name: Ashwini Gutha**
 
-In this lab I have created an Android application with a Login page, Registration page and a home page. The home page uses Speech recognition API to convert speech to text. This application is also deployed on Smart Watch emulator. Login page includes 2 buttons login, register. On clicking register button, page is transferred to registration page. On clicking login, it navigates to home page. Registration page has a form to take basic information from the user. Home page also includes logout button which redirects back to login page.
+In this lab I have created an Android application with a Login page, Registration page and a home page. The home page uses Speech recognition API to convert speech to text. This application is also deployed on Smart Watch emulator. Login page includes 2 buttons login, register. 
+On clicking register button, page is transferred to registration page. On clicking login, it navigates to home page. Registration page has a form to take basic information from the user. Home page also includes logout button which redirects back to login page.
 
 **1.This figure shows Android application "Speak It!" deployed on my phone.**
 
