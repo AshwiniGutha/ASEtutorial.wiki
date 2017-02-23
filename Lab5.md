@@ -2,7 +2,7 @@
 
 Name: Ashwini Gutha
 
-In this lab I have created an Android application with a Sign Up page and a home page. The home page uses Google Maps Android API to display current location. 
+In this lab I have created an Android application with a Sign Up page and a home page. The home page uses Google Maps Android API to display current location with custom marker using the image from SignUp form.
 
 1.**This screenshot shows Application on my Android phone.**
 
@@ -28,7 +28,7 @@ In this lab I have created an Android application with a Sign Up page and a home
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab5/Documentation/withcam.jpg)
 
-5.After Signup, “Home Page" is opened which has a Map with Custom Marker at current location. It uses the image from SignUp form. We can see it in the screenshot below.
+5.**After Signup, “Home Page" is opened which has a Map with Custom Marker at current location**. It uses the image from SignUp form. We can see it in the screenshot below.
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab5/Documentation/loc22.jpg)
 
@@ -42,7 +42,7 @@ In this lab I have created an Android application with a Sign Up page and a home
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab5/Documentation/uploadedPic.jpg)
 
-5.Again after Signup, “Home Page" is opened which uses the image from SignUp form. We can see it in the screenshot below.
+7.Again after Signup, “Home Page" is opened which uses the image from SignUp form. We can see it in the screenshot below.
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab5/Documentation/oc1.jpg)
 
