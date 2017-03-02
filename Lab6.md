@@ -30,6 +30,8 @@ In this game, you'll look around the game world to find and collect object and i
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab6/Documentation/last%20(1).jpeg)
 
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab6/Documentation/watch1.PNG)
+
 
 
 
