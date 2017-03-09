@@ -2,8 +2,8 @@
 
 Name: Ashwini Gutha
 
-In this Lab we created a Web application with Gmail OAuth Login & Registration page. A Client Side Mash Up is also created using google custom search web service and google knowledge search graph knowledge service. Google custom search web service gives images and web results of the search results.
-This Mashup application is created with Speech to text API and Alchemy Sentiment API(Knowledge Service API).
+In this Lab we created an Ionic application with Login, Registration page and Home page.
+Home page consists of Mashup using two Web Services. This Mashup application is created with Speech to text API and Alchemy Sentiment API(Knowledge Service API). User's speech is recorded and converted to text using Speech to text API and this text is given as query to Alchemy Sentiment API and   
 
 **Mashup Web Application:**
 
