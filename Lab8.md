@@ -14,6 +14,8 @@
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab8/Documentation/3.jpg)
 
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab8/Documentation/op.png)
+
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab8/Documentation/4.jpg)
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab8/Documentation/6.jpg)
