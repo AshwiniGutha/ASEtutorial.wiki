@@ -32,10 +32,12 @@ User can delete their information by providing Id and then by clicking delete bu
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(332).png)
 
-![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(333).png)
+The deleted data will not be displayed on the home screen
 
-![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(334).png)
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(333).png)
 
 The delete also reflects on our 'Mlab' account and the data is deleted from database as well.
 
-![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(338).png)
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(334).png)
+
+
