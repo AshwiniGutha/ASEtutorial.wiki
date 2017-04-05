@@ -40,4 +40,12 @@ The delete also reflects on our 'Mlab' account and the data is deleted from data
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(334).png)
 
+**Screenshots of deployment my application on Amazon web services**
+
+![](https://github.com/AshwiniGuthaD/AshwiniGuthaD/blob/master/documentation/pic.jpg)
+
+**AWS url link:**
+Sample-env-1.b2rddrvm4c.us-west-2.elasticbeanstalk.com
+
+
 
