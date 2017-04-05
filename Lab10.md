@@ -15,3 +15,11 @@
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(333).png)
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(334).png)
+
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(335).png)
+
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(336).png)
+
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(337).png)
+
+![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(338).png)
