@@ -2,9 +2,17 @@
 
 # Name: Ashwini Gutha
 
+In this application, I created a REST service for CRUD operation in MongoDB. This Web Application has a SignUp/Login page and after entering login details it display all	the users and details of user. The home page also provides options for	update or delete user data. I have deployed my application on to Amazon	instance.
+
+**LoginPage:** In the login and register page, the user needs to enter the details to redirect to home page of my application. If the user details are already present in the database, then the page is redirected to the home page else user needs to register first.	
+
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/login.PNG)
 
+Whenever a new user registers, his/her information is stored in the MongoDB. The stored information can be accessed through our 'mlab' account.
+
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(335).png)
+
+After LogIn or sign up, the page is redirected to the home page wherethe details of all the users in my 'mlab' account database are displayed. 
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(329).png)
 
