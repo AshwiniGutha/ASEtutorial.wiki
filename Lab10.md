@@ -16,16 +16,26 @@ After LogIn or sign up, the page is redirected to the home page wherethe details
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(329).png)
 
+User can update their information by providing Id and updated information in the given fields and then by clicking update button.
+
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(330).png)
+
+Here details of last Id are updated. These updated details are displayed on home page.
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(331).png)
 
+The update also reflects on our 'Mlab' account and the data is updated in database as well.
+
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(336).png)
+
+User can delete their information by providing Id and then by clicking delete button.
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(332).png)
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(333).png)
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(334).png)
+
+The delete also reflects on our 'Mlab' account and the data is deleted from database as well.
 
 ![](https://github.com/AshwiniGutha/AseTutorial/blob/master/Lab10/Documentation/Screenshot%20(338).png)
