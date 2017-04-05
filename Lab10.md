@@ -42,10 +42,19 @@ The delete also reflects on our 'Mlab' account and the data is deleted from data
 
 **Screenshots of deployment my application on Amazon web services**
 
+![](https://github.com/AshwiniGuthaD/AshwiniGuthaD/blob/master/documentation/1.jpg)
+
+![](https://github.com/AshwiniGuthaD/AshwiniGuthaD/blob/master/documentation/.jpg)
+
 ![](https://github.com/AshwiniGuthaD/AshwiniGuthaD/blob/master/documentation/pic.jpg)
 
 **AWS url link:**
+
 Sample-env-1.b2rddrvm4c.us-west-2.elasticbeanstalk.com
+
+**Screenshot of My web application page after hosting on AWS**
+
+![](https://github.com/AshwiniGuthaD/AshwiniGuthaD/blob/master/documentation/3.jpg)
 
 
 
